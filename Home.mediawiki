@@ -1,0 +1,38 @@
+==Welcome to the OCP Data Center Facility Sustainability WIKI==
+The Sustainability is a Sub-project within the [https://www.opencompute.org/wiki/Data_Center_Facility Data Center Facility Project].
+
+
+===Leadership===
+* [mailto:priya.chhiba@ocproject.net Priya Chhiba (Google)]
+* [mailto:ewa.klimek@ocproject.net Ewa Klimek (Roxtec)]
+
+
+===Public Mailing List===
+* Page: [https://ocp-all.groups.io/g/DCF-Sustainability https://ocp-all.groups.io/g/DCF-Sustainability]
+* Post: [mailto:DCF-Sustainability@OCP-All.groups.io DCF-Sustainability@OCP-All.groups.io]
+* Subscribe: [mailto:DCF-Sustainability+subscribe@OCP-All.groups.io DCF-Sustainability+subscribe@OCP-All.groups.io]
+* Unsubscribe: [mailto:DCF-Sustainability+unsubscribe@OCP-All.groups.io DCF-Sustainability+unsubscribe@OCP-All.groups.io]
+
+
+===Scope===
+The Open Compute Project (OCP) - Data Center Facilities (DCF) Sustainability Project was
+formed to align the DCF project with the fifth OCP tenet - Sustainability. OCP has an IT focused
+Sustainability Initiative that focuses on the decarbonization of the IT infrastructure. This
+DCF-Sustainability Project is focused on decarbonizing the non-IT aspects of the data center.
+This project will engage industry partners to develop technology roadmaps, provide guidelines
+for the data center industry in support of achieving net zero carbon goals through innovation and
+collaboration in products and technologies. OCPs unique combination of hyperscalar influence,
+vendors and sub-projects such as the OCP Ready Program can be leveraged to accelerate the
+industry’s sustainability goals.
+
+
+===Documents===
+* [DCF Sustainability Meeting Notes:[https://docs.google.com/document/d/1-k4NvvVv2YymTS8OfFw1pHk2LVVavMFTQOZsTbhXcYE/edit?pli=1#]]
+* [Work Stream Ideas: [https://docs.google.com/spreadsheets/d/1Xvd-OnjyupuyTfftAhviLFEUKTV3iYaQOGMwjOaiXYE/edit?usp=share_link]]
+* [Project Charter [https://drive.google.com/file/d/1fFkF0pfbTgs5xowroRZFgyKdpdR7qLoV/view?usp=share_link]]
+
+
+===Past DCF Sustainability Events===
+
+*[https://www.youtube.com/watch?v=FOOpTogcLUc March 1, 2023]
+*[https://www.youtube.com/watch?v=yLcBdXTuDXc Jan 3, 2023]

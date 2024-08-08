@@ -34,6 +34,14 @@ industry’s sustainability goals.
 
 ===Past DCF Sustainability Events===
 
+{| class="wikitable" style="width:100%;"
+|-
+!2024!!2023
+|-
+| style="width:50%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=ujtZPKuot98 Jul 31, 2024]
+* [https://www.youtube.com/watch?v=r0-HNlNHCwI Jul 24, 2024]
+* [https://www.youtube.com/watch?v=ddKqAyZ-OOI Jul 10, 2024]
 * [https://www.youtube.com/watch?v=HdN_nGJsCU8 Jun 19, 2024]
 * [https://www.youtube.com/watch?v=b5U6vWqxjcM Jun 12, 2024]
 * [https://www.youtube.com/watch?v=bzFIDpO5Cps Jun 12, 2024]
@@ -58,6 +66,7 @@ industry’s sustainability goals.
 * [https://www.youtube.com/watch?v=lyAER45zycI Jan 17, 2024]
 * [https://www.youtube.com/watch?v=PAWrbtvV6po Jan 09, 2024]
 * [https://www.youtube.com/watch?v=GQAE1jZkzpk Jan 03, 2024]
+| style="width:50%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=wmkeuoTrZwc Dec 20, 2023]
 * [https://www.youtube.com/watch?v=Ne52nUMIRdY Dec 06, 2023]
 * [https://www.youtube.com/watch?v=6wuljyB6tSU Nov 22, 2023]
@@ -73,5 +82,6 @@ industry’s sustainability goals.
 * [https://www.youtube.com/watch?v=IEOfCTQqRgk Aug 16, 2023]
 * [https://www.youtube.com/watch?v=hOk7ZDAg4Zw Aug 10, 2023]
 * [https://www.youtube.com/watch?v=QFWiF8EKsqo Aug 02, 2023]
-* [https://www.youtube.com/watch?v=FOOpTogcLUc March 1, 2023]
-* [https://www.youtube.com/watch?v=yLcBdXTuDXc Jan 3, 2023]
+* [https://www.youtube.com/watch?v=FOOpTogcLUc Mar 01, 2023]
+* [https://www.youtube.com/watch?v=yLcBdXTuDXc Jan 03, 2023]
+|}

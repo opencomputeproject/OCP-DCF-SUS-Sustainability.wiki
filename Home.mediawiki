@@ -36,9 +36,19 @@ industry’s sustainability goals.
 
 {| class="wikitable" style="width:100%;"
 |-
-!2024!!2023
+!2025!!2024!!2023
 |-
-| style="width:50%; vertical-align:top; text-align:left;" |
+| style="width:33%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=4Z7ysuGrFD4 Jan 08, 2025 - 2PM]
+* [https://www.youtube.com/watch?v=56jTpMizYwU Jan 08, 2025 - 12PM]
+| style="width:34%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=wfxWUSMmo_w Dec 04, 2024]
+* [https://www.youtube.com/watch?v=xdInZMQTOK4 Nov 13, 2024]
+* [https://www.youtube.com/watch?v=aMXmWRA4XNg Nov 06, 2024]
+* [https://www.youtube.com/watch?v=gslf1OSa-EE Sep 18, 2024]
+* [https://www.youtube.com/watch?v=oGuyn9UHahQ Sep 11, 2024]
+* [https://www.youtube.com/watch?v=40nK1Ys3Hyw Sep 04, 2024]
+* [https://www.youtube.com/watch?v=w3XG50cpEg4 Aug 28, 2024]
 * [https://www.youtube.com/watch?v=ujtZPKuot98 Jul 31, 2024]
 * [https://www.youtube.com/watch?v=r0-HNlNHCwI Jul 24, 2024]
 * [https://www.youtube.com/watch?v=ddKqAyZ-OOI Jul 10, 2024]
@@ -66,7 +76,7 @@ industry’s sustainability goals.
 * [https://www.youtube.com/watch?v=lyAER45zycI Jan 17, 2024]
 * [https://www.youtube.com/watch?v=PAWrbtvV6po Jan 09, 2024]
 * [https://www.youtube.com/watch?v=GQAE1jZkzpk Jan 03, 2024]
-| style="width:50%; vertical-align:top; text-align:left;" |
+| style="width:33%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=wmkeuoTrZwc Dec 20, 2023]
 * [https://www.youtube.com/watch?v=Ne52nUMIRdY Dec 06, 2023]
 * [https://www.youtube.com/watch?v=6wuljyB6tSU Nov 22, 2023]

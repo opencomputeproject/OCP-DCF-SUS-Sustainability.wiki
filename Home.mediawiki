@@ -1,18 +1,15 @@
 ==Welcome to the OCP Data Center Facility Sustainability WIKI==
 The Sustainability is a Sub-project within the [https://www.opencompute.org/wiki/Data_Center_Facility Data Center Facility Project].
 
-
 ===Leadership===
 * [mailto:priya.chhiba@ocproject.net Priya Chhiba (Google)]
 * [mailto:ewa.klimek@ocproject.net Ewa Klimek (Roxtec)]
-
 
 ===Public Mailing List===
 * Page: [https://ocp-all.groups.io/g/DCF-Sustainability https://ocp-all.groups.io/g/DCF-Sustainability]
 * Post: [mailto:DCF-Sustainability@OCP-All.groups.io DCF-Sustainability@OCP-All.groups.io]
 * Subscribe: [mailto:DCF-Sustainability+subscribe@OCP-All.groups.io DCF-Sustainability+subscribe@OCP-All.groups.io]
 * Unsubscribe: [mailto:DCF-Sustainability+unsubscribe@OCP-All.groups.io DCF-Sustainability+unsubscribe@OCP-All.groups.io]
-
 
 ===Scope===
 The Open Compute Project (OCP) - Data Center Facilities (DCF) Sustainability Project was
@@ -25,12 +22,10 @@ collaboration in products and technologies. OCPs unique combination of hyperscal
 vendors and sub-projects such as the OCP Ready Program can be leveraged to accelerate the
 industry’s sustainability goals.
 
-
 ===Documents===
 * [DCF Sustainability Meeting Notes:[https://docs.google.com/document/d/1-k4NvvVv2YymTS8OfFw1pHk2LVVavMFTQOZsTbhXcYE/edit?pli=1#]]
 * [Work Stream Ideas: [https://docs.google.com/spreadsheets/d/1Xvd-OnjyupuyTfftAhviLFEUKTV3iYaQOGMwjOaiXYE/edit?usp=share_link]]
 * [Project Charter [https://drive.google.com/file/d/1fFkF0pfbTgs5xowroRZFgyKdpdR7qLoV/view?usp=share_link]]
-
 
 ===Past DCF Sustainability Events===
 
@@ -107,4 +102,18 @@ industry’s sustainability goals.
 * [https://www.youtube.com/watch?v=QFWiF8EKsqo Aug 02, 2023]
 * [https://www.youtube.com/watch?v=FOOpTogcLUc Mar 01, 2023]
 * [https://www.youtube.com/watch?v=yLcBdXTuDXc Jan 03, 2023]
+|}
+
+
+===Past DCF Sustainability - Clean Backup Power workstream Events===
+
+{| class="wikitable" style="width:100%;"
+|-
+!2025
+|-
+| style="width:100%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=jt4m5xFreUE Sep 16, 2025]
+* [https://www.youtube.com/watch?v=BQsIdTRKEis Jul 15, 2025]
+* [https://www.youtube.com/watch?v=n38DMttLmX0 Jun 17, 2025]
+* [https://www.youtube.com/watch?v=IAK5fIR4O8M May 20, 2025]
 |}
